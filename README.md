@@ -1,11 +1,18 @@
-# Hi, I’m Lucas
+## Featured projects
 
-I make websites and turn ideas into things you can try in your browser.
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/slopehop.webp" width="100%" alt="Illustration of a snowy 3D resort map with a marked ski trail and chairlift"><br>
+<strong><a href="https://github.com/lucas-made-an-account/slopehop">SlopeHop</a></strong><br>
+Explore ski resorts in 3D and preview a day on the slopes.
+</td>
+<td width="50%" valign="top">
+<img src="assets/chessscanner.webp" width="100%" alt="Illustration of a phone scanning a handwritten score sheet beside a chess knight"><br>
+<strong><a href="https://github.com/lucas-made-an-account/chessscanner">ChessScanner</a></strong><br>
+Turn a photo of a chess scoresheet into an editable PGN game.
+</td>
+</tr>
+</table>
 
-## Script Labs
-
-My developer portfolio, with selected work in web apps, developer tools, and data platforms.
-
-<a href="https://github.com/lucas-made-an-account/scriptlabs"><img src="assets/script-labs-preview.webp" width="100%" alt="Screenshot of the Script Labs portfolio homepage"></a>
-
-[View the Script Labs repository →](https://github.com/lucas-made-an-account/scriptlabs)
+<sub>Repository links require access.</sub>
