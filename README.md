@@ -1,9 +1,11 @@
-<img src="assets/alpine-banner.webp" width="100%" alt="Lucas. A snow-covered alpine ridge and frozen lake at dawn.">
+# Hi, I’m Lucas
 
 I make websites and turn ideas into things you can try in your browser.
 
-## Featured project
+## Script Labs
 
-<a href="https://github.com/lucas-made-an-account/scriptlabs"><img src="assets/script-labs.webp" width="100%" alt="A warm-lit studio among snowy firs at dusk."></a>
+My developer portfolio, with selected work in web apps, developer tools, and data platforms.
 
-**[Script Labs ↗](https://github.com/lucas-made-an-account/scriptlabs)** · My software portfolio.
+<a href="https://github.com/lucas-made-an-account/scriptlabs"><img src="assets/script-labs-preview.webp" width="100%" alt="Screenshot of the Script Labs portfolio homepage"></a>
+
+[View the Script Labs repository →](https://github.com/lucas-made-an-account/scriptlabs)
